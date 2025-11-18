@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Betting Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="betting-calculator">
+        <h1>Betting Calculator</h1>
+    </div>
+    <form id="betting-form">
+        <label for="stake">Сумма ставки:</label>
+        <input type="number" id="stake" name="stake" min="0.01" step="any" required>
+
+        <label for="odds">Коефіцієнт:</label>
+        <input type="number" id="odds" name="odds" step="any" min="1.01" required>
+
+        <label for="sport-type">Тип спорту:</label>
+        <select id="sport-type" name="sport-type" required>
+            <option value="poker">🃏 Покер</option>
+            <option value="football">⚽ Футбол</option>
+            <option value="basketball">🏀 Баскетбол</option>
+            <option value="tennis">🎾 Теніс</option>
+            <option value="hockey">🏒 Хокей</option>
+        </select>
+        <button type="submit">Розрахувати</button>
+    </form>
+    <div id="result" style="display: none;">
+        <h3>Результат розрахунку:</h3>
+        <p><strong>Потенційний виграш:</strong> <span id="potential-win"></span> ₴</p>
+        <p><strong>Чистий прибуток:</strong> <span id="profit"></span> ₴</p>
+        <p><strong>Тип гри:</strong> <span id="game-type-result"></span></p>
+    </div>
+    <div class="history-section">
+        <h2>📊 Історія останніх ставок</h2>
+        <ul id="history-list"></ul>
+        <button id="clear-history">Очистити історію</button>
+    </div>
+
+    <script src="bettingCalculator.js"></script>
+</body>
+
+</html>
